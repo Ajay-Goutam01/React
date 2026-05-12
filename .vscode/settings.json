@@ -1,0 +1,17 @@
+{
+  "editor.quickSuggestionsDelay": 0,
+
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": true
+  },
+
+  "editor.inlineSuggest.enabled": true,
+
+  "tailwindCSS.emmetCompletions": true,
+
+  "files.associations": {
+    "*.js": "javascriptreact"
+  }
+}

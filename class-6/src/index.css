@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100vh;
+  width: 100%;
+  font-family: Arial, sans-serif;
+  background-color: black;
+  color: beige;
+}
+
+/* Form */
+form{
+  padding: 15px;
+  background-color: rgba(87, 72, 72, 0.5);
+  display: flex;
+  gap: 10px;
+  width: fit-content;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+button{
+  border-radius: 5px;
+  padding: 5px 10px;
+  background-color: green;
+  border: solid rebeccapurple;
+  color: white;
+  cursor: pointer;
+}
+
+/* Contact List */
+.contact-list{
+  display: flex;
+  flex-wrap: wrap;        /* 🔥 important */
+  gap: 15px;
+  padding: 10px;
+  margin: 10px;
+}
+
+/* Each Card */
+.contact-Name{
+  display: flex;
+  justify-content: space-between;  /* 🔥 main fix */
+  align-items: center;
+  background-color: #222;
+  padding: 10px 15px;
+  border-radius: 10px;
+  min-width: 250px;
+  width: 100%;
+}
+.contact-Name h1{
+  font-size: 18px;
+}
+
+.contact-Name p{
+  font-size: 14px;
+  color: lightgray;
+}
